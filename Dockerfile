@@ -30,5 +30,3 @@ ENTRYPOINT ["/entrypoint.sh"]
 
 # Start application
 CMD ["npm", "start"]
-
-
